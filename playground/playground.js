@@ -1,4 +1,4 @@
-import {NanoXR,NanoXRScene,NanoXRNode,NanoXRMesh,NanoXRGeometry,NanoXRMaterial} from 'https://cdn.jsdelivr.net/gh/anyelo888ra-ux/NanoXR@main/nanoxr.js';
+import {NanoXR,NanoXRScene,NanoXRNode,NanoXRMesh,NanoXRGeometry,NanoXRMaterial} from 'https://cdn.jsdelivr.net/gh/anyelo888ra-ux/NanoXR@v0.2.1/nanoxr.js';
 const canvas=document.querySelector('#nanoxr-canvas'),status=document.querySelector('#engine-status'),sceneStatus=document.querySelector('#scene-status'),fpsEl=document.querySelector('#fps');
 const nameEl=document.querySelector('#demo-name'),titleEl=document.querySelector('#demo-title'),descEl=document.querySelector('#demo-description'),chip=document.querySelector('#demo-chip');
 const choices=[...document.querySelectorAll('.demo-choice')],pauseBtn=document.querySelector('#pause'),resetBtn=document.querySelector('#reset'),vrBtn=document.querySelector('#vr');
