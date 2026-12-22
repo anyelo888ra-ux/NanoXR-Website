@@ -1,18 +1,22 @@
 # NanoXR Website
 
-Official website concept for NanoXR, kept separate from the engine repository.
+Official website for the NanoXR web XR engine project. The website is intentionally separate from the engine repository.
 
-## Structure
-- `index.html` — landing page
-- `docs/` — project documentation and current limitations
-- `playground/` — interactive standalone visual preview
+## What's inside
+- `index.html` — project landing page
+- `docs/` — architecture, setup, compatibility notes and roadmap
+- `playground/` — interactive gallery: DVD Bounce, NanoXR Cube, Energy Orb and Mini Room
 - `assets/` — shared styles, site script and favicon
 - `.github/workflows/pages.yml` — GitHub Pages deployment
 
 ## Publish with GitHub Pages
-1. Create the repository `anyelo888ra-ux/NanoXR-Website`.
-2. Upload these files to the repository root on `main`.
-3. In GitHub, open **Settings → Pages** and set **Build and deployment** to **GitHub Actions**.
-4. The workflow deploys the static site. The expected URL is `https://anyelo888ra-ux.github.io/NanoXR-Website/`.
+1. Open **Settings → Pages**.
+2. Set **Build and deployment** to **GitHub Actions**.
+3. Pushes to `main` deploy the static website automatically.
 
-The preview is not yet the NanoXR engine itself. It is an interactive visual placeholder; engine integration should follow once the runtime's scene and renderer APIs are ready.
+Expected URL: https://anyelo888ra-ux.github.io/NanoXR-Website/
+
+## Important technical note
+The current gallery is a collection of CSS 3D visual prototypes. It is not yet powered by the NanoXR engine and does not start WebXR sessions. This is intentional: the engine still needs its real scene graph and production renderer before these demos can honestly be described as engine-powered.
+
+Engine source: https://github.com/anyelo888ra-ux/NanoXR
