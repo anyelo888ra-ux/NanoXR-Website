@@ -8,7 +8,7 @@ Official website and documentation for NanoXR.
 ## Contents
 - `index.html`: landing page
 - `docs/`: overview, quick start, architecture, browser support and security guides
-- `playground/`: DVD Bounce, NanoXR Cube, Energy Orb and Mini Room prototypes
+- `playground/`: DVD Bounce, NanoXR N, Energy Orb and Mini Room rendered by NanoXR v0.2.0
 - `assets/`: shared CSS/JS and PNG/ICO favicon pair
 - `.github/workflows/pages.yml`: GitHub Pages deployment
 
