@@ -1,22 +1,22 @@
 # NanoXR Website
 
-Official website for the NanoXR web XR engine project. The website is intentionally separate from the engine repository.
+Official website and documentation for NanoXR.
+- Website: https://anyelo888ra-ux.github.io/NanoXR-Website/
+- Docs: https://anyelo888ra-ux.github.io/NanoXR-Website/docs/
+- Playground: https://anyelo888ra-ux.github.io/NanoXR-Website/playground/
 
-## What's inside
-- `index.html` — project landing page
-- `docs/` — architecture, setup, compatibility notes and roadmap
-- `playground/` — interactive gallery: DVD Bounce, NanoXR Cube, Energy Orb and Mini Room
-- `assets/` — shared styles, site script and favicon
-- `.github/workflows/pages.yml` — GitHub Pages deployment
+## Contents
+- `index.html`: landing page
+- `docs/`: overview, quick start, architecture, browser support and security guides
+- `playground/`: DVD Bounce, NanoXR Cube, Energy Orb and Mini Room prototypes
+- `assets/`: shared CSS/JS and PNG/ICO favicon pair
+- `.github/workflows/pages.yml`: GitHub Pages deployment
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages**.
-2. Set **Build and deployment** to **GitHub Actions**.
-3. Pushes to `main` deploy the static website automatically.
+## Favicon
+`assets/favicon.png` is primary; `assets/favicon.ico` is the compatibility fallback. Both use the same NanoXR monogram. The previous SVG remains as an unused legacy asset.
 
-Expected URL: https://anyelo888ra-ux.github.io/NanoXR-Website/
+## GitHub Pages
+Set **Settings → Pages → Build and deployment → GitHub Actions**. Pushes to `main` deploy the site.
 
-## Important technical note
-The current gallery is a collection of CSS 3D visual prototypes. It is not yet powered by the NanoXR engine and does not start WebXR sessions. This is intentional: the engine still needs its real scene graph and production renderer before these demos can honestly be described as engine-powered.
-
-Engine source: https://github.com/anyelo888ra-ux/NanoXR
+## Demo status
+The current gallery uses CSS 3D prototypes. It is not yet powered by the NanoXR engine and does not start WebXR sessions. Engine source: https://github.com/anyelo888ra-ux/NanoXR
