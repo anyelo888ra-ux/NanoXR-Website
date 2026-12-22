@@ -1,0 +1,1 @@
+document.getElementById('year').textContent=new Date().getFullYear();const menu=document.querySelector('.menu');const nav=document.querySelector('.topbar nav');if(menu&&nav)menu.addEventListener('click',()=>nav.classList.toggle('open'));
